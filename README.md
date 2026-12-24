@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [1603-design-parking-system](https://github.com/tushitavishwakarma/Leetcode/tree/master/1603-design-parking-system) |
 | [1748-sum-of-unique-elements](https://github.com/tushitavishwakarma/Leetcode/tree/master/1748-sum-of-unique-elements) |
 ## Two Pointers
 |  |
@@ -34,4 +35,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/tushitavishwakarma/Leetcode/tree/master/0231-power-of-two) |
+## Design
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/tushitavishwakarma/Leetcode/tree/master/1603-design-parking-system) |
+## Simulation
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/tushitavishwakarma/Leetcode/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
