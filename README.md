@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/tushitavishwakarma/Leetcode/tree/master/0231-power-of-two) |
+| [0509-fibonacci-number](https://github.com/tushitavishwakarma/Leetcode/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/tushitavishwakarma/Leetcode/tree/master/0231-power-of-two) |
+| [0509-fibonacci-number](https://github.com/tushitavishwakarma/Leetcode/tree/master/0509-fibonacci-number) |
 ## Design
 |  |
 | ------- |
@@ -43,4 +45,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/tushitavishwakarma/Leetcode/tree/master/1603-design-parking-system) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/tushitavishwakarma/Leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/tushitavishwakarma/Leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
