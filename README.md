@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/tushitavishwakarma/Leetcode/tree/master/0051-n-queens) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tushitavishwakarma/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1732-find-the-highest-altitude](https://github.com/tushitavishwakarma/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/tushitavishwakarma/Leetcode/tree/master/1748-sum-of-unique-elements) |
@@ -69,4 +70,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1732-find-the-highest-altitude](https://github.com/tushitavishwakarma/Leetcode/tree/master/1732-find-the-highest-altitude) |
+## Backtracking
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/tushitavishwakarma/Leetcode/tree/master/0051-n-queens) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/tushitavishwakarma/Leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
