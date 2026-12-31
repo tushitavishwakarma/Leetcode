@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/tushitavishwakarma/Leetcode/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/tushitavishwakarma/Leetcode/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/tushitavishwakarma/Leetcode/tree/master/0509-fibonacci-number) |
 | [1492-the-kth-factor-of-n](https://github.com/tushitavishwakarma/Leetcode/tree/master/1492-the-kth-factor-of-n) |
 ## Bit Manipulation
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/tushitavishwakarma/Leetcode/tree/master/0258-add-digits) |
 | [1603-design-parking-system](https://github.com/tushitavishwakarma/Leetcode/tree/master/1603-design-parking-system) |
 | [1920-build-array-from-permutation](https://github.com/tushitavishwakarma/Leetcode/tree/master/1920-build-array-from-permutation) |
 ## Dynamic Programming
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/tushitavishwakarma/Leetcode/tree/master/0258-add-digits) |
 | [1492-the-kth-factor-of-n](https://github.com/tushitavishwakarma/Leetcode/tree/master/1492-the-kth-factor-of-n) |
 ## Prime Factorization
 |  |
